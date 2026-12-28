@@ -1,50 +1,48 @@
 /* ==========================================================================
-   IMPACTO BATERIAS — DESIGN SYSTEM (60-30-10 & ACESSIBILIDADE SÊNIOR)
-   60% Neutros leves (#FFFFFF / #F6F7F9)
-   30% Azul automotivo confiável (#003366 / #00264D)
-   10% Amarelo sinalização (#FFCC00) + Verde WhatsApp (#1B8F4B)
-   Zero gradientes • Zero glassmorphism • Contraste WCAG AAA
+   IMPACTO BATERIAS — MODERN & ELEGANT DESIGN SYSTEM
+   Refined automotive navy + signal yellow + alabaster canvas
+   Zero AI-slop gradients • Subtle realistic elevation • Crisp typography
    ========================================================================== */
 
 :root {
-  /* 30% Brand Blue */
-  --blue-950: #001B38;
-  --blue-900: #00264D;
-  --blue-800: #003366;
-  --blue-700: #004488;
-  --blue-50:  #EEF4FA;
+  /* Brand Palette */
+  --navy-950: #041933;
+  --navy-900: #06254C; /* Primary Deep Automotive Navy */
+  --navy-800: #0A346B;
+  --navy-700: #11478D;
+  --navy-50:  #F0F5FB;
 
-  /* 10% Signal Yellow & WhatsApp Green */
-  --yellow-500: #E5B800;
-  --yellow-400: #FFCC00;
-  --yellow-100: #FFF9DB;
+  --yellow-500: #E5B700;
+  --yellow-400: #FFCC00; /* Moura-inspired Signal Yellow */
+  --yellow-100: #FFF9DF;
 
-  --wa-600: #15773D;
-  --wa-500: #1B8F4B;
+  --wa-600: #178C47;
+  --wa-500: #1FA855; /* Crisp WhatsApp Action Green */
 
-  /* 60% Calm Neutral Canvas */
+  /* Neutral Canvas */
   --white: #FFFFFF;
-  --surface-soft: #F6F7F9;
-  --ink: #18202A;          /* > 14:1 contrast on white */
-  --ink-secondary: #3D4957; /* > 8.5:1 contrast on white */
-  --ink-muted: #596575;     /* > 5.7:1 contrast on white */
-  --border: #DCE1E8;
-  --border-strong: #B8C4D4;
+  --canvas: #F8F9FB;
+  --ink: #111B29;
+  --ink-secondary: #435163;
+  --ink-muted: #657487;
+  --border: #E5E9F0;
+  --border-strong: #CBD4E1;
 
-  /* Highly Legible Sans-Serif Typography */
-  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
-  --font-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  /* Modern Refined Typography */
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
 
-  /* Senior-Friendly Generous Type Scale (>= 17px body) */
-  --text-sm:   0.9375rem; /* 15px — only for secondary captions */
-  --text-base: 1.0625rem; /* 17px mobile body */
-  --text-lg:   1.1875rem; /* 19px lead */
-  --text-xl:   1.3125rem; /* 21px card titles */
-  --text-2xl:  clamp(1.5rem, 3.8vw, 1.95rem);
-  --text-3xl:  clamp(1.75rem, 4.4vw, 2.35rem);
-  --text-hero: clamp(2rem, 5.8vw, 3.15rem);
+  /* Type Scale */
+  --text-xs:   0.8125rem; /* 13px */
+  --text-sm:   0.9375rem; /* 15px */
+  --text-base: 1.0625rem; /* 17px */
+  --text-lg:   1.1875rem; /* 19px */
+  --text-xl:   1.3125rem; /* 21px */
+  --text-2xl:  clamp(1.5rem, 3.6vw, 1.9rem);
+  --text-3xl:  clamp(1.75rem, 4.2vw, 2.35rem);
+  --text-hero: clamp(2.05rem, 5.4vw, 3.25rem);
 
-  /* Generous Breathing Room */
+  /* Spacing */
   --s-2: 0.5rem;
   --s-3: 0.75rem;
   --s-4: 1rem;
@@ -56,23 +54,24 @@
   --s-16: 4rem;
   --s-20: 5rem;
 
-  /* Clean Subtle Radii (Handcrafted, Not Pill-Blob) */
-  --r-sm: 4px;
-  --r-md: 6px;
+  /* Refined Modern Radii */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-full: 9999px;
+
+  /* Realistic Subtle Elevation (Never Neon, Never Heavy) */
+  --shadow-xs: 0 1px 2px rgba(6, 37, 76, 0.05);
+  --shadow-sm: 0 2px 6px rgba(6, 37, 76, 0.06), 0 1px 2px rgba(6, 37, 76, 0.04);
+  --shadow-md: 0 10px 28px rgba(6, 37, 76, 0.08), 0 2px 6px rgba(6, 37, 76, 0.04);
+  --shadow-fab: 0 8px 24px rgba(4, 25, 51, 0.22), 0 2px 6px rgba(4, 25, 51, 0.12);
 
   /* Layout */
-  --container-max: 1080px;
-  --header-height: 70px;
-  --mobile-bar-height: 64px;
+  --container-max: 1100px;
+  --header-height: 72px;
 
-  /* Crisp Transitions */
-  --t-fast: 150ms;
-  --t-base: 240ms;
-  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-
-@media (min-width: 768px) {
-  :root {
-    --text-base: 1.125rem; /* 18px desktop body for effortless reading */
-  }
+  /* Smooth Modern Motion */
+  --t-fast: 170ms;
+  --t-base: 260ms;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
