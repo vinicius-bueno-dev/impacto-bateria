@@ -2,13 +2,13 @@
   "name": "Impacto Baterias",
   "short_name": "Impacto Baterias",
   "description": "Entrega e instalação rápida de baterias automotivas em São Paulo.",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
-  "background_color": "#04152D",
+  "background_color": "#001B38",
   "theme_color": "#003366",
   "icons": [
     {
-      "src": "/assets/favicon.svg",
+      "src": "./assets/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     }
