@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" role="img" aria-label="Diagrama técnico flat de bateria automotiva 12V Impacto Baterias">
+  <!-- Flat Blueprint Surface (Zero Gradients, Zero Blur) -->
+  <rect width="560" height="400" fill="#002454"/>
+
+  <!-- Fine Technical Registration Grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1">
+    <line x1="40" y1="0" x2="40" y2="400"/>
+    <line x1="140" y1="0" x2="140" y2="400"/>
+    <line x1="280" y1="0" x2="280" y2="400"/>
+    <line x1="420" y1="0" x2="420" y2="400"/>
+    <line x1="520" y1="0" x2="520" y2="400"/>
+    <line x1="0" y1="60" x2="560" y2="60"/>
+    <line x1="0" y1="200" x2="560" y2="200"/>
+    <line x1="0" y1="340" x2="560" y2="340"/>
+  </g>
+
+  <!-- Corner Registration Marks -->
+  <g stroke="#FFD100" stroke-width="2" fill="none">
+    <polyline points="16,32 16,16 32,16"/>
+    <polyline points="528,16 544,16 544,32"/>
+    <polyline points="16,368 16,384 32,384"/>
+    <polyline points="528,384 544,384 544,368"/>
+  </g>
+
+  <!-- Top Technical Header -->
+  <text x="36" y="38" font-family="'IBM Plex Mono', monospace" font-size="11" font-weight="600" fill="#FFD100" letter-spacing="1.6">SPEC // 12V AUTOMOTIVA</text>
+  <text x="524" y="38" text-anchor="end" font-family="'IBM Plex Mono', monospace" font-size="11" fill="#A9C4E4" letter-spacing="1.2">EFB • AGM • SLI</text>
+
+  <!-- Hard Offset Shadow Block -->
+  <rect x="116" y="136" width="344" height="204" fill="#001635"/>
+
+  <!-- Left Terminal (-) -->
+  <g transform="translate(152, 82)">
+    <rect x="8" y="0" width="26" height="22" fill="#D5DEE8" stroke="#001635" stroke-width="2"/>
+    <rect x="0" y="22" width="42" height="12" fill="#003E8A" stroke="#FFD100" stroke-width="2"/>
+    <text x="21" y="-8" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="700" fill="#A9C4E4">NEG (−)</text>
+  </g>
+
+  <!-- Right Terminal (+) -->
+  <g transform="translate(366, 82)">
+    <rect x="8" y="0" width="26" height="22" fill="#FFD100" stroke="#001635" stroke-width="2"/>
+    <rect x="0" y="22" width="42" height="12" fill="#D93829" stroke="#FFD100" stroke-width="2"/>
+    <text x="21" y="-8" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="700" fill="#FFD100">POS (+)</text>
+  </g>
+
+  <!-- Top Battery Cap -->
+  <rect x="104" y="116" width="352" height="32" fill="#003E8A" stroke="#FFD100" stroke-width="2.5"/>
+  <!-- Flat Yellow Stripe -->
+  <rect x="104" y="146" width="352" height="12" fill="#FFD100"/>
+
+  <!-- Main Flat Battery Body -->
+  <rect x="110" y="158" width="340" height="174" fill="#002F6C" stroke="#FFD100" stroke-width="2.5"/>
+
+  <!-- Vertical Structural Ribs -->
+  <g stroke="#004499" stroke-width="3">
+    <line x1="132" y1="174" x2="132" y2="316"/>
+    <line x1="146" y1="174" x2="146" y2="316"/>
+    <line x1="414" y1="174" x2="414" y2="316"/>
+    <line x1="428" y1="174" x2="428" y2="316"/>
+  </g>
+
+  <!-- Center Spec Plate (Flat Editorial Label) -->
+  <rect x="166" y="176" width="228" height="138" fill="#001C42" stroke="#FFD100" stroke-width="2"/>
+  <rect x="166" y="176" width="228" height="30" fill="#FFD100"/>
+  <text x="280" y="196" text-anchor="middle" font-family="'Space Grotesk', Arial, sans-serif" font-size="14" font-weight="700" fill="#001C42" letter-spacing="1.2">ENERGIA DE PARTIDA 12V</text>
+
+  <!-- Flat Bolt Box -->
+  <rect x="182" y="220" width="66" height="78" fill="#002F6C" stroke="#FFD100" stroke-width="2"/>
+  <polygon points="222,232 199,261 214,261 208,286 233,255 218,255" fill="#FFD100"/>
+
+  <!-- Flat Technical Readouts -->
+  <g transform="translate(262, 232)" font-family="'IBM Plex Mono', monospace">
+    <text x="0" y="6" font-size="10" fill="#A9C4E4">LINHA COMPLETA</text>
+    <text x="0" y="24" font-size="13" font-weight="700" fill="#FFFFFF">40Ah — 180Ah</text>
+
+    <line x1="0" y1="36" x2="116" y2="36" stroke="#004499" stroke-width="1.5"/>
+
+    <text x="0" y="54" font-size="10" fill="#A9C4E4">GARANTIA</text>
+    <text x="0" y="70" font-size="12" font-weight="700" fill="#FFD100">ORIGINAL DE FÁBRICA</text>
+  </g>
+
+  <!-- Bottom Dimension Callout -->
+  <g stroke="#A9C4E4" stroke-opacity="0.65" stroke-width="1.2">
+    <line x1="110" y1="360" x2="450" y2="360"/>
+    <line x1="110" y1="352" x2="110" y2="368"/>
+    <line x1="450" y1="352" x2="450" y2="368"/>
+  </g>
+  <rect x="202" y="350" width="156" height="20" fill="#002454"/>
+  <text x="280" y="364" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="11" fill="#A9C4E4">CARROS • MOTOS • PESADOS</text>
+</svg>

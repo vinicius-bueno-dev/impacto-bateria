@@ -1,0 +1,78 @@
+/* ==========================================================================
+   IMPACTO BATERIAS — DESIGN SYSTEM (60-30-10 & ACESSIBILIDADE SÊNIOR)
+   60% Neutros leves (#FFFFFF / #F6F7F9)
+   30% Azul automotivo confiável (#003366 / #00264D)
+   10% Amarelo sinalização (#FFCC00) + Verde WhatsApp (#1B8F4B)
+   Zero gradientes • Zero glassmorphism • Contraste WCAG AAA
+   ========================================================================== */
+
+:root {
+  /* 30% Brand Blue */
+  --blue-950: #001B38;
+  --blue-900: #00264D;
+  --blue-800: #003366;
+  --blue-700: #004488;
+  --blue-50:  #EEF4FA;
+
+  /* 10% Signal Yellow & WhatsApp Green */
+  --yellow-500: #E5B800;
+  --yellow-400: #FFCC00;
+  --yellow-100: #FFF9DB;
+
+  --wa-600: #15773D;
+  --wa-500: #1B8F4B;
+
+  /* 60% Calm Neutral Canvas */
+  --white: #FFFFFF;
+  --surface-soft: #F6F7F9;
+  --ink: #18202A;          /* > 14:1 contrast on white */
+  --ink-secondary: #3D4957; /* > 8.5:1 contrast on white */
+  --ink-muted: #596575;     /* > 5.7:1 contrast on white */
+  --border: #DCE1E8;
+  --border-strong: #B8C4D4;
+
+  /* Highly Legible Sans-Serif Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+
+  /* Senior-Friendly Generous Type Scale (>= 17px body) */
+  --text-sm:   0.9375rem; /* 15px — only for secondary captions */
+  --text-base: 1.0625rem; /* 17px mobile body */
+  --text-lg:   1.1875rem; /* 19px lead */
+  --text-xl:   1.3125rem; /* 21px card titles */
+  --text-2xl:  clamp(1.5rem, 3.8vw, 1.95rem);
+  --text-3xl:  clamp(1.75rem, 4.4vw, 2.35rem);
+  --text-hero: clamp(2rem, 5.8vw, 3.15rem);
+
+  /* Generous Breathing Room */
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.25rem;
+  --s-6: 1.5rem;
+  --s-8: 2rem;
+  --s-10: 2.5rem;
+  --s-12: 3rem;
+  --s-16: 4rem;
+  --s-20: 5rem;
+
+  /* Clean Subtle Radii (Handcrafted, Not Pill-Blob) */
+  --r-sm: 4px;
+  --r-md: 6px;
+
+  /* Layout */
+  --container-max: 1080px;
+  --header-height: 70px;
+  --mobile-bar-height: 64px;
+
+  /* Crisp Transitions */
+  --t-fast: 150ms;
+  --t-base: 240ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --text-base: 1.125rem; /* 18px desktop body for effortless reading */
+  }
+}

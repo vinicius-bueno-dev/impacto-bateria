@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 48" width="264" height="48" role="img" aria-label="Impacto Baterias">
+  <!-- Flat Geometric Battery Mark (Zero Gradients) -->
+  <g transform="translate(0, 2)">
+    <!-- Terminals -->
+    <rect x="9" y="0" width="9" height="5" fill="#FFD100"/>
+    <rect x="28" y="0" width="9" height="5" fill="#FFD100"/>
+    <!-- Outer frame -->
+    <rect x="2" y="5" width="42" height="37" fill="#FFD100"/>
+    <!-- Inner cutout -->
+    <rect x="6" y="9" width="34" height="29" fill="#002F6C"/>
+    <!-- Sharp flat lightning bolt -->
+    <polygon points="26,11 14,25 22,25 19,36 32,21 24,21" fill="#FFD100"/>
+  </g>
+
+  <!-- Flat Industrial Wordmark -->
+  <g transform="translate(56, 0)">
+    <text x="0" y="27" font-family="'Space Grotesk', 'Arial Narrow', Arial, sans-serif" font-weight="700" font-size="25" letter-spacing="0.4" fill="#FFFFFF">IMPACTO</text>
+    <rect x="0" y="33" width="24" height="3" fill="#FFD100"/>
+    <text x="31" y="39" font-family="'IBM Plex Mono', Consolas, monospace" font-weight="600" font-size="11.5" letter-spacing="2.8" fill="#FFD100">BATERIAS</text>
+  </g>
+</svg>
