@@ -480,6 +480,104 @@ fieldset {
 }
 
 /* ==========================================================================
+   SLIM INFINITE BRAND LOGO CAROUSEL
+   ========================================================================== */
+.brands-marquee-strip {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 0.95rem 0;
+  overflow: hidden;
+}
+
+.marquee-viewport {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%);
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: brandMarquee 24s linear infinite;
+}
+
+.brands-marquee-strip:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-group {
+  display: flex;
+  align-items: center;
+  gap: 2.75rem;
+  padding-right: 2.75rem;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .marquee-group {
+    gap: 4.25rem;
+    padding-right: 4.25rem;
+  }
+}
+
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  opacity: 0.88;
+  transition: opacity var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
+}
+
+.marquee-item:hover {
+  opacity: 1;
+  transform: scale(1.04);
+}
+
+.marquee-item img {
+  height: 22px;
+  width: auto;
+  max-width: 118px;
+  object-fit: contain;
+}
+
+@media (min-width: 768px) {
+  .marquee-item img {
+    height: 26px;
+    max-width: 132px;
+  }
+}
+
+@keyframes brandMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
+  .marquee-group[aria-hidden='true'] {
+    display: none;
+  }
+  .marquee-group {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-right: 0;
+  }
+}
+
+/* ==========================================================================
    SECTIONS
    ========================================================================== */
 .section {
