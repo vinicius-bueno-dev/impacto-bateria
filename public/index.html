@@ -37,8 +37,8 @@
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="./css/tokens.css?v=10" />
-  <link rel="stylesheet" href="./css/styles.css?v=10" />
+  <link rel="stylesheet" href="./css/tokens.css?v=11" />
+  <link rel="stylesheet" href="./css/styles.css?v=11" />
 
   <!-- Structured Data: AutoPartsStore -->
   <script type="application/ld+json">
@@ -211,15 +211,28 @@
             </fieldset>
 
             <div class="field-group">
+              <label class="field-label" for="vehicleMake">Montadora do veículo (opcional)</label>
+              <select id="vehicleMake" name="vehicleMake" class="flat-input">
+                <option value="">Carregando montadoras...</option>
+              </select>
+            </div>
+
+            <div class="field-group model-combobox-wrap">
               <label class="field-label" for="vehicleModel">Modelo e ano (opcional)</label>
               <input
                 type="text"
                 id="vehicleModel"
                 name="vehicleModel"
                 class="flat-input"
-                placeholder="Ex.: Onix 2020, Corolla, Gol..."
+                placeholder="Selecione a montadora ou digite (ex.: Onix 2020)"
                 autocomplete="off"
+                role="combobox"
+                aria-expanded="false"
+                aria-autocomplete="list"
+                aria-controls="modelSuggestions"
               />
+              <ul id="modelSuggestions" class="model-suggestions" role="listbox" hidden></ul>
+              <span class="field-status" id="modelStatus" aria-live="polite"></span>
             </div>
 
             <div class="field-group">
@@ -563,6 +576,6 @@
   </a>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
-  <script src="./js/app.js?v=10" defer></script>
+  <script src="./js/app.js?v=11" defer></script>
 </body>
 </html>
